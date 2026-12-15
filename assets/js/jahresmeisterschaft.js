@@ -94,14 +94,15 @@
 
   function renderGesamt(el, data, list, limit) {
     var termine = data.termine, rows = limit ? list.slice(0, limit) : list;
-    var head = "<tr><th>Rg.</th><th>Name</th><th>Kl.</th><th class=\"num\">Elo</th>" +
+    /* Gesamt gleich nach dem Namen – am Handy sieht man Name und Punkte ohne Scrollen */
+    var head = '<tr><th>Rg.</th><th>Name</th><th class="num">Gesamt</th><th>Kl.</th><th class="num">Elo</th>' +
       (limit ? "" : termine.map(function (t, i) { return '<th class="num">T' + (i + 1) + " · " + datumKurz(t.datum) + "</th>"; }).join("")) +
-      '<th class="num">Gesamt</th></tr>';
+      "</tr>";
     var body = rows.map(function (r) {
-      return "<tr><td>" + rankBadge(r.rang) + '</td><td class="name">' + esc(r.name) + '</td><td class="muted">' + klasseKurz(r.kat) +
-        '</td><td class="num muted">' + (r.elo || "–") + "</td>" +
+      return "<tr><td>" + rankBadge(r.rang) + '</td><td class="name">' + esc(r.name) + '</td><td class="total">' + r.total +
+        '</td><td class="muted">' + klasseKurz(r.kat) + '</td><td class="num muted">' + (r.elo || "–") + "</td>" +
         (limit ? "" : r.wp.map(function (w) { return '<td class="num">' + (w === null ? "–" : w) + "</td>"; }).join("")) +
-        '<td class="total">' + r.total + "</td></tr>";
+        "</tr>";
     }).join("");
     el.innerHTML = '<div class="table-box"><table class="ranking"><thead>' + head + "</thead><tbody>" + body + "</tbody></table></div>";
   }
