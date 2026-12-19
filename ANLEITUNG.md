@@ -110,6 +110,7 @@ Der Kasten `id="weihnachtsturnier"` in `index.html` wirbt für das Turnier. Nach
   danach `bash 19_anmeldung.sh`. Ist der Server nicht erreichbar, bietet das Formular eine fertige Mail an info@ an.
 - In die Anmelde-Excel holen: `python -X utf8 anmeldungen_in_excel.py <turnier-kennung>` (im selben Ordner).
 - Datenschutzerklärung Punkt 7 beschreibt das; **spätestens einen Monat nach dem Turnier am Server löschen.**
+- **Nach dem Nennungsschluss 2026 wurde der Abschnitt `#anmelden` samt Formular von `weihnachtsturnier.html` entfernt** (Dezember 2026, statt dessen Startrangliste und Ablauf). Fürs nächste Turnier das Formular aus dem Commit `7623cf4` zurückholen und `data-*` anpassen; `assets/js/anmeldung.js` liegt unverändert bereit.
 - Neues Turnier mit Anmeldung: Formular-Abschnitt kopieren, Kennung/Titel/Schluss/Eckdaten anpassen.
 
 ### Zahlen & Rekorde
@@ -197,6 +198,7 @@ Lehrkräfte als „Prof. Nachname“ bzw. im Impressum mit vollem Titel.
 - [ ] Termine Bezirksfinale und Landesfinale 2026/27 in `data/termine.json` eintragen.
 - [ ] Hinweis-Kasten Weihnachtsturnier nach dem 21.12.2026 von der Startseite nehmen.
 - [ ] Online-Anmeldungen Weihnachtsturnier bis 21.01.2027 am Server löschen (`/srv/feedback/anmeldungen.jsonl`).
+- [ ] Startrangliste Weihnachtsturnier (`data/startliste-weihnachtsturnier-2026.json`, Abschnitt `#startliste`, `assets/js/startliste.js`) nach dem Turnier entfernen oder durch die Ergebnisse ersetzen. Erzeugt mit `11_Schach/Swiss-Manager/werkzeuge/startliste_homepage.py`; Einwand gegen einen Namen → dort in `ABGEMELDET` bzw. Datei bearbeiten, sofort neu erzeugen und veröffentlichen. Oben auf der Seite stehen drei Unterlagen nebeneinander (`#unterlagen`): Ausschreibung, **Turnierinfo** (`assets/turniere/weihnachtsturnier-2026-turnierinfo.pdf`, erzeugt mit `werkzeuge/turnierinfo_pdf.py`, enthält die Zahl der Anmeldungen) und Zeitplan. Ändert sich die Zahl der Anmeldungen: `startliste_homepage.py`, dann `turnierinfo_pdf.py` laufen lassen und die Zahl im Kasten von `index.html` anpassen.
 - [ ] Eigene Partien (Landes-/Bundesfinale) in `data/partien.json` ergänzen.
 - [ ] Anfänger:innen-Listen 2022/23–2024/25 fehlen (schon auf der alten Seite).
 

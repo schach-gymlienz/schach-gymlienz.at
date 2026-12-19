@@ -53,101 +53,52 @@
     </div>
   </section>
 
-  <section class="section">
-    <div class="wrap row">
-      <div class="card grow" style="display:flex;flex-direction:column;gap:18px">
-        <div class="tiles">
-          <div class="tile"><small>Datum &amp; Uhrzeit</small><b>Mo, 21.12.2026</b><span>7:45 – ca. 14:30 Uhr</span></div>
-          <div class="tile"><small>Ort</small><b>Gymnasium Lienz</b><span>Festsaal · Maximilianstraße 11</span></div>
-          <div class="tile"><small>Nennungsschluss</small><b>14.12.2026</b><span>Nenngeld 5 €</span></div>
-        </div>
-        <div class="prose" style="max-width:none">
-          <h2>Turniermodus</h2>
-          <p>9 Runden Schweizer System · Bedenkzeit 15 Minuten pro Spieler:in und Partie · Pausenjause mit Getränk.</p>
-          <h2>Gruppen (für die Endergebnisse)</h2>
-          <ul>
-            <li>Volksschulen</li>
-            <li>Mädchen</li>
-            <li>Mittelschule/Gymnasium: jeweils 1., 2., 3. und 4. Klassen</li>
-            <li>Oberstufe I (5.–6. Klasse)</li>
-            <li>Oberstufe II (7.–9. Klasse)</li>
-          </ul>
-          <h2>Preise</h2>
-          <p>Für jede Gruppe: Pokale, Medaillen, Sachpreise und Trostpreise.</p>
-          <h2>Anmeldung</h2>
-          <p>Am einfachsten mit dem <a href="#anmelden">Anmeldeformular</a> weiter unten, oder im Gymnasium am Infotisch (Pausenraum 1. Stock) – bis spätestens <strong>14. Dezember 2026</strong>.</p>
-          <p class="muted small">Mit der Teilnahme stimmen die Teilnehmer:innen der Veröffentlichung ihres Namens und der Verwendung von Turnierfotos zu. Die Anmeldedaten verwenden wir nur für die Organisation des Turniers und löschen sie danach.</p>
-          <p>Auf dein Kommen freuen sich die Schulschachbetreuer des Gymnasiums, Prof. Stadler und Prof. Amon.</p>
-          
-        </div>
-        <div class="btn-row">
-          <a class="btn btn-gold" href="#anmelden">Jetzt anmelden</a>
-          <a class="btn btn-navy" href="assets/turniere/weihnachtsturnier-2026-ausschreibung.pdf" download>Ausschreibung als PDF</a>
-          <a class="btn btn-soft" href="archiv.html?kat=Weihnachtsturnier">Berichte der letzten Jahre</a>
-        </div>
-      </div>
-      <aside class="card side">
-        <a href="assets/turniere/weihnachtsturnier-2026-ausschreibung.pdf"><img src="assets/turniere/weihnachtsturnier-2026-plakat.jpg" alt="Plakat: Einladung zum 26. Osttiroler Weihnachts-Schulschachturnier 2026" width="900" height="1273" style="border-radius:10px"></a>
-      </aside>
-    </div>
-  </section>
-
-  <section class="section" id="anmelden">
+  <section class="section" id="unterlagen">
     <div class="wrap">
-      <div class="card anmeldung">
-        <h2>Anmeldung</h2>
-        <dl class="anmelde-eckdaten">
-          <div><dt>Wann</dt><dd>Montag, 21.12.2026,<br>7:45&nbsp;–&nbsp;ca.&nbsp;14:30&nbsp;Uhr</dd></div>
-          <div><dt>Wo</dt><dd>Gymnasium Lienz, Festsaal<br>(Maximilianstraße&nbsp;11)</dd></div>
-          <div><dt>Modus</dt><dd>9&nbsp;Runden Schweizer System,<br>15&nbsp;Minuten pro Spieler:in und Partie</dd></div>
-          <div><dt>Nenngeld</dt><dd>5&nbsp;€ (am Turniertag mitbringen),<br>Pausenjause mit Getränk inklusive</dd></div>
-          <div><dt>Nennungsschluss</dt><dd>Montag, 14.12.2026</dd></div>
-        </dl>
-
-        <form id="anmeldeformular" class="anmelde-form" novalidate
-              data-turnier="weihnachtsturnier-2026" data-titel="Weihnachtsturnier 2026" data-schluss="2026-12-14"
-              data-ziel="https://anmeldung.amon-online.de/anmeldung">
-          <label class="field" for="an-vorname">Vorname<input id="an-vorname" name="vorname" type="text" required maxlength="50" autocomplete="given-name"></label>
-          <label class="field" for="an-nachname">Nachname<input id="an-nachname" name="nachname" type="text" required maxlength="50" autocomplete="family-name"></label>
-          <label class="field" for="an-schule">Schule<input id="an-schule" name="schule" type="text" required minlength="2" maxlength="100" placeholder="z. B. Gymnasium Lienz, MS Sillian, VS Dölsach"></label>
-          <label class="field" for="an-klasse">Klasse
-            <select id="an-klasse" name="klasse" required>
-              <option value="">bitte wählen</option>
-              <option value="VS">Volksschule</option>
-              <optgroup label="Mittelschule / Gymnasium">
-                <option value="1">1. Klasse</option>
-                <option value="2">2. Klasse</option>
-                <option value="3">3. Klasse</option>
-                <option value="4">4. Klasse</option>
-              </optgroup>
-              <optgroup label="Oberstufe I">
-                <option value="5">5. Klasse</option>
-                <option value="6">6. Klasse</option>
-              </optgroup>
-              <optgroup label="Oberstufe II">
-                <option value="7">7. Klasse</option>
-                <option value="8">8. Klasse</option>
-                <option value="9">9. Klasse</option>
-              </optgroup>
-            </select>
-          </label>
-          <fieldset class="field anmelde-wahl">
-            <legend>Mädchen</legend>
-            <label><input type="radio" name="weiblich" value="ja" required> ja</label>
-            <label><input type="radio" name="weiblich" value="nein"> nein</label>
-          </fieldset>
-          <label class="anmelde-haken"><input type="checkbox" name="einverstanden" required>
-            <span>Einverstanden: Mein Name und Turnierfotos dürfen veröffentlicht werden. Meine Anmeldedaten werden nur für die Organisation des Turniers verwendet und danach gelöscht (<a href="datenschutz.html#anmeldung">Datenschutz</a>).</span></label>
-          <label class="anmelde-honig" aria-hidden="true">Website<input name="website" type="text" tabindex="-1" autocomplete="off"></label>
-          <div class="btn-row"><button type="submit" class="btn btn-gold">Anmeldung absenden</button></div>
-        </form>
-        <div id="anmelde-meldung" class="anmelde-meldung" role="status" tabindex="-1" hidden></div>
-        <p class="muted small">Lieber per Mail? Schreib an <a href="mailto:info@schach-gymlienz.at?subject=Anmeldung%20Weihnachtsturnier%202026">info@schach-gymlienz.at</a> (Vorname, Nachname, Schule, Klasse).</p>
+      <div class="dokumente">
+        <a class="card dokument" href="assets/turniere/weihnachtsturnier-2026-ausschreibung.pdf">
+          <img src="assets/turniere/weihnachtsturnier-2026-plakat.jpg" alt="Plakat und Ausschreibung des 26. Osttiroler Weihnachts-Schulschachturniers 2026" width="900" height="1273">
+          <b>Ausschreibung</b><span>Plakat mit allen Bedingungen · PDF</span>
+        </a>
+        <a class="card dokument" href="assets/turniere/weihnachtsturnier-2026-turnierinfo.pdf">
+          <img src="assets/turniere/weihnachtsturnier-2026-turnierinfo.jpg" alt="Turnierinfo: Datum, Ort, 187 Anmeldungen, Turniermodus, Gruppen, Preise und Ablauf am Turniertag" width="910" height="1287" loading="lazy">
+          <b>Turnierinfo</b><span>Modus, Gruppen, Preise, Ablauf · PDF</span>
+        </a>
+        <a class="card dokument" href="assets/turniere/weihnachtsturnier-2026-zeitplan.pdf">
+          <img src="assets/turniere/weihnachtsturnier-2026-zeitplan.jpg" alt="Zeitplan: Registrierung 7:45 bis 8:05 Uhr, Begrüßung 8:15 Uhr, 9 Runden, Siegerehrung 14:00 Uhr" width="910" height="1287" loading="lazy">
+          <b>Zeitplan</b><span>alle Rundenzeiten · PDF</span>
+        </a>
       </div>
     </div>
   </section>
+
+  <section class="section" id="startliste" data-quelle="data/startliste-weihnachtsturnier-2026.json">
+    <div class="wrap">
+      <div class="card">
+        <h2>Startrangliste: <span id="startliste-zahl">…</span> Anmeldungen</h2>
+        <p class="muted small">Stand <span id="startliste-stand">…</span> · Die Nummer ist deine Startnummer – sie steht auch auf deiner Anmeldekarte.</p>
+        <div class="startliste-zahlen">
+          <div><h3>Schulen</h3><ul id="startliste-schulen" class="balkenliste"></ul></div>
+          <div><h3>Kategorien</h3><ul id="startliste-kategorien" class="balkenliste"></ul></div>
+        </div>
+        <div class="startliste-suche">
+          <label class="field" for="startliste-suche">Name oder Schule suchen
+            <input id="startliste-suche" type="search" autocomplete="off" placeholder="z. B. Gruber oder HAK"></label>
+          <span id="startliste-treffer" class="muted small" role="status"></span>
+        </div>
+        <div class="table-box">
+          <table class="ranking startliste-tabelle">
+            <thead><tr><th class="num">Nr.</th><th>Name</th><th>Schule</th><th>Kategorie</th></tr></thead>
+            <tbody id="startliste-zeilen"></tbody>
+          </table>
+        </div>
+        <p class="notice small" style="margin-top:16px">Mit der Teilnahme stimmen die Teilnehmer:innen der Veröffentlichung ihres Namens zu (siehe Ausschreibung). Soll ein Name nicht hier stehen, schreib bitte an <a href="mailto:info@schach-gymlienz.at">info@schach-gymlienz.at</a> – wir entfernen ihn sofort.</p>
+      </div>
+    </div>
+  </section>
+
 </main>
-<script src="assets/js/anmeldung.js" defer></script>
+<script src="assets/js/startliste.js" defer></script>
 
 <!-- FUSSZEILE (auf allen Seiten gleich) -->
 <footer class="site-footer" id="kontakt">

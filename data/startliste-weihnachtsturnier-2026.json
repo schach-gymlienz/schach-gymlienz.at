@@ -1,0 +1,1169 @@
+{
+"turnier": "26. Osttiroler Weihnachts-Schulschachturnier 2026",
+"stand": "19.12.2026",
+"kategorien": [
+"Volksschulen",
+"1. Klassen",
+"2. Klassen",
+"3. Klassen",
+"4. Klassen",
+"Oberstufe I (5.–6.)",
+"Oberstufe II (7.–9.)"
+],
+"spieler": [
+{
+"nr": 1,
+"n": "Squasi Ernesto",
+"s": "Gymnasium Lienz",
+"k": "Oberstufe II (7.–9.)"
+},
+{
+"nr": 2,
+"n": "Messner Tobias",
+"s": "HTL Lienz",
+"k": "Oberstufe I (5.–6.)"
+},
+{
+"nr": 3,
+"n": "Meier Raphael",
+"s": "Gymnasium Lienz",
+"k": "Oberstufe II (7.–9.)"
+},
+{
+"nr": 4,
+"n": "Theurl Rafaela",
+"s": "Gymnasium Lienz",
+"k": "Oberstufe II (7.–9.)",
+"w": 1
+},
+{
+"nr": 5,
+"n": "Amon Markus",
+"s": "Gymnasium Lienz",
+"k": "Oberstufe I (5.–6.)"
+},
+{
+"nr": 6,
+"n": "Stocker Simon",
+"s": "Gymnasium Lienz",
+"k": "4. Klassen"
+},
+{
+"nr": 7,
+"n": "Unterasinger Timo",
+"s": "MS Lienz Nord",
+"k": "3. Klassen"
+},
+{
+"nr": 8,
+"n": "Gasser Noah",
+"s": "Gymnasium Lienz",
+"k": "Oberstufe I (5.–6.)"
+},
+{
+"nr": 9,
+"n": "Zeiner Viktor",
+"s": "HTL Lienz",
+"k": "Oberstufe II (7.–9.)"
+},
+{
+"nr": 10,
+"n": "Knapp Andreas",
+"s": "HAK Lienz",
+"k": "Oberstufe I (5.–6.)"
+},
+{
+"nr": 11,
+"n": "Stadler Konstantin",
+"s": "Gymnasium Lienz",
+"k": "1. Klassen"
+},
+{
+"nr": 12,
+"n": "Geiger Fridolin",
+"s": "MS Abfaltersbach",
+"k": "1. Klassen"
+},
+{
+"nr": 13,
+"n": "Bacher Ben",
+"s": "Gymnasium Lienz",
+"k": "4. Klassen"
+},
+{
+"nr": 14,
+"n": "Weiler Leo",
+"s": "HTL Lienz",
+"k": "Oberstufe I (5.–6.)"
+},
+{
+"nr": 15,
+"n": "Frey Luis",
+"s": "Gymnasium Lienz",
+"k": "Oberstufe I (5.–6.)"
+},
+{
+"nr": 16,
+"n": "Stadler Gregor",
+"s": "VS Nikolsdorf",
+"k": "Volksschulen"
+},
+{
+"nr": 17,
+"n": "Scheiber Elija",
+"s": "Gymnasium Lienz",
+"k": "4. Klassen"
+},
+{
+"nr": 18,
+"n": "Mayerl Markus",
+"s": "MS Nußdorf-Debant",
+"k": "2. Klassen"
+},
+{
+"nr": 19,
+"n": "Steininger Valentin",
+"s": "Gymnasium Lienz",
+"k": "3. Klassen"
+},
+{
+"nr": 20,
+"n": "Ackerer Noah",
+"s": "Gymnasium Lienz",
+"k": "Oberstufe I (5.–6.)"
+},
+{
+"nr": 21,
+"n": "Aichner Leon",
+"s": "Gymnasium Lienz",
+"k": "Oberstufe II (7.–9.)"
+},
+{
+"nr": 22,
+"n": "Ameseder Julian",
+"s": "HTL Lienz",
+"k": "Oberstufe II (7.–9.)"
+},
+{
+"nr": 23,
+"n": "Arzmann Alessandro",
+"s": "MS Egger Lienz",
+"k": "1. Klassen"
+},
+{
+"nr": 24,
+"n": "Baumgartner Juri",
+"s": "HTL Lienz",
+"k": "Oberstufe II (7.–9.)"
+},
+{
+"nr": 25,
+"n": "Beiten Anna",
+"s": "HAK Lienz",
+"k": "Oberstufe I (5.–6.)",
+"w": 1
+},
+{
+"nr": 26,
+"n": "Benedikt David",
+"s": "HAK Lienz",
+"k": "Oberstufe II (7.–9.)"
+},
+{
+"nr": 27,
+"n": "Blasisker Laurin",
+"s": "Gymnasium Lienz",
+"k": "2. Klassen"
+},
+{
+"nr": 28,
+"n": "Bodner Finn",
+"s": "HTL Lienz",
+"k": "Oberstufe I (5.–6.)"
+},
+{
+"nr": 29,
+"n": "Bodner Samuel",
+"s": "HAK Lienz",
+"k": "Oberstufe I (5.–6.)"
+},
+{
+"nr": 30,
+"n": "Brugger Samuel",
+"s": "BORG Lienz",
+"k": "Oberstufe I (5.–6.)"
+},
+{
+"nr": 31,
+"n": "Buchacher Benjamin",
+"s": "Gymnasium Lienz",
+"k": "1. Klassen"
+},
+{
+"nr": 32,
+"n": "Buchner Alexander",
+"s": "Gymnasium Lienz",
+"k": "1. Klassen"
+},
+{
+"nr": 33,
+"n": "Bundschuh Felix",
+"s": "Gymnasium Lienz",
+"k": "4. Klassen"
+},
+{
+"nr": 34,
+"n": "Bundschuh Finn",
+"s": "Gymnasium Lienz",
+"k": "2. Klassen"
+},
+{
+"nr": 35,
+"n": "Burger Raphael",
+"s": "Gymnasium Lienz",
+"k": "4. Klassen"
+},
+{
+"nr": 36,
+"n": "Curi Hadi",
+"s": "MS Egger Lienz",
+"k": "4. Klassen"
+},
+{
+"nr": 37,
+"n": "Danielian Hugo",
+"s": "Gymnasium Lienz",
+"k": "Oberstufe I (5.–6.)"
+},
+{
+"nr": 38,
+"n": "Dobnig David",
+"s": "Gymnasium Lienz",
+"k": "2. Klassen"
+},
+{
+"nr": 39,
+"n": "Ebner Luca",
+"s": "Gymnasium Lienz",
+"k": "2. Klassen"
+},
+{
+"nr": 40,
+"n": "Eder Colin",
+"s": "Gymnasium Lienz",
+"k": "3. Klassen"
+},
+{
+"nr": 41,
+"n": "Edlinger Ben",
+"s": "Gymnasium Lienz",
+"k": "2. Klassen"
+},
+{
+"nr": 42,
+"n": "Edlinger Greta",
+"s": "HAK Lienz",
+"k": "Oberstufe I (5.–6.)",
+"w": 1
+},
+{
+"nr": 43,
+"n": "Egger Adrian",
+"s": "HAK Lienz",
+"k": "Oberstufe II (7.–9.)"
+},
+{
+"nr": 44,
+"n": "Ernstbrunner Franco",
+"s": "Gymnasium Lienz",
+"k": "4. Klassen"
+},
+{
+"nr": 45,
+"n": "Fercher Julian",
+"s": "HTL Lienz",
+"k": "Oberstufe II (7.–9.)"
+},
+{
+"nr": 46,
+"n": "Fleißner Florian",
+"s": "Gymnasium Lienz",
+"k": "4. Klassen"
+},
+{
+"nr": 47,
+"n": "Franz Leopold",
+"s": "Gymnasium Lienz",
+"k": "2. Klassen"
+},
+{
+"nr": 48,
+"n": "Freiberger Mathias",
+"s": "VS Michael Gamper",
+"k": "Volksschulen"
+},
+{
+"nr": 49,
+"n": "Freiberger Sebastian",
+"s": "VS Michael Gamper",
+"k": "Volksschulen"
+},
+{
+"nr": 50,
+"n": "Fritzer Jamey-Dean",
+"s": "MS Nußdorf-Debant",
+"k": "1. Klassen"
+},
+{
+"nr": 51,
+"n": "Gaßler Paul",
+"s": "HAK Lienz",
+"k": "Oberstufe I (5.–6.)"
+},
+{
+"nr": 52,
+"n": "Gietl Julian",
+"s": "Gymnasium Lienz",
+"k": "4. Klassen"
+},
+{
+"nr": 53,
+"n": "Goller Thomas",
+"s": "HTL Lienz",
+"k": "Oberstufe II (7.–9.)"
+},
+{
+"nr": 54,
+"n": "Gomille Jonas",
+"s": "Gymnasium Lienz",
+"k": "Oberstufe I (5.–6.)"
+},
+{
+"nr": 55,
+"n": "Gomille Lorenz",
+"s": "Gymnasium Lienz",
+"k": "3. Klassen"
+},
+{
+"nr": 56,
+"n": "Großlercher Raphael",
+"s": "MS Nußdorf-Debant",
+"k": "4. Klassen"
+},
+{
+"nr": 57,
+"n": "Gruber Joel",
+"s": "Gymnasium Lienz",
+"k": "2. Klassen"
+},
+{
+"nr": 58,
+"n": "Gsaller Leonhard",
+"s": "MS Matrei",
+"k": "1. Klassen"
+},
+{
+"nr": 59,
+"n": "Guggenberger Simon",
+"s": "Gymnasium Lienz",
+"k": "2. Klassen"
+},
+{
+"nr": 60,
+"n": "Gussger Fabian",
+"s": "Gymnasium Lienz",
+"k": "Oberstufe II (7.–9.)"
+},
+{
+"nr": 61,
+"n": "Haag Jonah",
+"s": "Gymnasium Lienz",
+"k": "1. Klassen"
+},
+{
+"nr": 62,
+"n": "Hassler Nathan",
+"s": "HAK Lienz",
+"k": "Oberstufe I (5.–6.)"
+},
+{
+"nr": 63,
+"n": "Heregger Leon",
+"s": "HTL Lienz",
+"k": "Oberstufe II (7.–9.)"
+},
+{
+"nr": 64,
+"n": "Hofer Christoph",
+"s": "HAK Lienz",
+"k": "Oberstufe I (5.–6.)"
+},
+{
+"nr": 65,
+"n": "Hofmann Benjamin",
+"s": "Gymnasium Lienz",
+"k": "Oberstufe I (5.–6.)"
+},
+{
+"nr": 66,
+"n": "Hohenwarter Tobias",
+"s": "Gymnasium Lienz",
+"k": "Oberstufe I (5.–6.)"
+},
+{
+"nr": 67,
+"n": "Hopfgartner Thomas",
+"s": "Gymnasium Lienz",
+"k": "Oberstufe I (5.–6.)"
+},
+{
+"nr": 68,
+"n": "Hotzler Oscar-Miles",
+"s": "Gymnasium Lienz",
+"k": "4. Klassen"
+},
+{
+"nr": 69,
+"n": "Hunsamer Sophie",
+"s": "Gymnasium Lienz",
+"k": "1. Klassen",
+"w": 1
+},
+{
+"nr": 70,
+"n": "Istenig Leon",
+"s": "Gymnasium Lienz",
+"k": "Oberstufe I (5.–6.)"
+},
+{
+"nr": 71,
+"n": "Ivanov Martin",
+"s": "Gymnasium Lienz",
+"k": "2. Klassen"
+},
+{
+"nr": 72,
+"n": "Jank Elias",
+"s": "HAK Lienz",
+"k": "Oberstufe I (5.–6.)"
+},
+{
+"nr": 73,
+"n": "Jasari Ensar",
+"s": "PTS Lienz",
+"k": "Oberstufe I (5.–6.)"
+},
+{
+"nr": 74,
+"n": "Jesacher Maximilian",
+"s": "Gymnasium Lienz",
+"k": "2. Klassen"
+},
+{
+"nr": 75,
+"n": "Jungmann Max",
+"s": "Gymnasium Lienz",
+"k": "4. Klassen"
+},
+{
+"nr": 76,
+"n": "Kampitsch Tobias",
+"s": "HAK Lienz",
+"k": "Oberstufe I (5.–6.)"
+},
+{
+"nr": 77,
+"n": "Kellner Philip",
+"s": "Gymnasium Lienz",
+"k": "Oberstufe I (5.–6.)"
+},
+{
+"nr": 78,
+"n": "Khaibar Mohammed",
+"s": "Gymnasium Lienz",
+"k": "3. Klassen"
+},
+{
+"nr": 79,
+"n": "Klammer Elisa",
+"s": "HAK Lienz",
+"k": "Oberstufe I (5.–6.)",
+"w": 1
+},
+{
+"nr": 80,
+"n": "Koban Hugo",
+"s": "VS Debant",
+"k": "Volksschulen"
+},
+{
+"nr": 81,
+"n": "Koban Kuno",
+"s": "VS Debant",
+"k": "Volksschulen"
+},
+{
+"nr": 82,
+"n": "Kofler Christopher",
+"s": "Gymnasium Lienz",
+"k": "3. Klassen"
+},
+{
+"nr": 83,
+"n": "Kollnig Anna",
+"s": "Gymnasium Lienz",
+"k": "1. Klassen",
+"w": 1
+},
+{
+"nr": 84,
+"n": "Kollreider Dominik",
+"s": "HTL Lienz",
+"k": "Oberstufe I (5.–6.)"
+},
+{
+"nr": 85,
+"n": "König Friedrich",
+"s": "Gymnasium Lienz",
+"k": "4. Klassen"
+},
+{
+"nr": 86,
+"n": "Krautgasser Raphael",
+"s": "MS Egger Lienz",
+"k": "3. Klassen"
+},
+{
+"nr": 87,
+"n": "Kügler Julian",
+"s": "Gymnasium Lienz",
+"k": "1. Klassen"
+},
+{
+"nr": 88,
+"n": "Kukić Liam",
+"s": "Gymnasium Lienz",
+"k": "3. Klassen"
+},
+{
+"nr": 89,
+"n": "Kurnik Timo",
+"s": "Gymnasium Lienz",
+"k": "Oberstufe I (5.–6.)"
+},
+{
+"nr": 90,
+"n": "Lackner Ben",
+"s": "VS Debant",
+"k": "Volksschulen"
+},
+{
+"nr": 91,
+"n": "Ladstätter Benjamin",
+"s": "Gymnasium Lienz",
+"k": "Oberstufe I (5.–6.)"
+},
+{
+"nr": 92,
+"n": "Lamprecht David",
+"s": "Gymnasium Lienz",
+"k": "2. Klassen"
+},
+{
+"nr": 93,
+"n": "Lamprecht Julian",
+"s": "Gymnasium Lienz",
+"k": "4. Klassen"
+},
+{
+"nr": 94,
+"n": "Lang Paul",
+"s": "Gymnasium Lienz",
+"k": "2. Klassen"
+},
+{
+"nr": 95,
+"n": "Lavoro Olivia",
+"s": "MS Egger Lienz",
+"k": "2. Klassen",
+"w": 1
+},
+{
+"nr": 96,
+"n": "Lenzhofer Sophia",
+"s": "HAK Lienz",
+"k": "Oberstufe I (5.–6.)",
+"w": 1
+},
+{
+"nr": 97,
+"n": "Lerchbaumer Leon",
+"s": "Gymnasium Lienz",
+"k": "2. Klassen"
+},
+{
+"nr": 98,
+"n": "Lerchbaumer Lorenz",
+"s": "HTL Lienz",
+"k": "Oberstufe II (7.–9.)"
+},
+{
+"nr": 99,
+"n": "Libiseller Nils",
+"s": "Gymnasium Lienz",
+"k": "Oberstufe I (5.–6.)"
+},
+{
+"nr": 100,
+"n": "Lo Piccolo Maceo",
+"s": "Gymnasium Lienz",
+"k": "2. Klassen"
+},
+{
+"nr": 101,
+"n": "Löschnig David",
+"s": "MS Nußdorf-Debant",
+"k": "3. Klassen"
+},
+{
+"nr": 102,
+"n": "Lottersberger Tobias",
+"s": "HAK Lienz",
+"k": "Oberstufe II (7.–9.)"
+},
+{
+"nr": 103,
+"n": "Madhusen Saabir",
+"s": "MS Egger Lienz",
+"k": "3. Klassen"
+},
+{
+"nr": 104,
+"n": "Mair Hannah",
+"s": "HAK Lienz",
+"k": "Oberstufe I (5.–6.)",
+"w": 1
+},
+{
+"nr": 105,
+"n": "Mair Julian",
+"s": "HTL Lienz",
+"k": "Oberstufe II (7.–9.)"
+},
+{
+"nr": 106,
+"n": "Makhamaev Yusuf",
+"s": "MS Egger Lienz",
+"k": "3. Klassen"
+},
+{
+"nr": 107,
+"n": "Malik Richard",
+"s": "MS Egger Lienz",
+"k": "2. Klassen"
+},
+{
+"nr": 108,
+"n": "Manhart Elena",
+"s": "Gymnasium Lienz",
+"k": "2. Klassen",
+"w": 1
+},
+{
+"nr": 109,
+"n": "Marizzi David",
+"s": "Gymnasium Lienz",
+"k": "Oberstufe I (5.–6.)"
+},
+{
+"nr": 110,
+"n": "Markowitz Maximilian",
+"s": "MS Nußdorf-Debant",
+"k": "2. Klassen"
+},
+{
+"nr": 111,
+"n": "Martinschek Julian",
+"s": "Gymnasium Lienz",
+"k": "Oberstufe I (5.–6.)"
+},
+{
+"nr": 112,
+"n": "Mattersberger Kilian",
+"s": "Gymnasium Lienz",
+"k": "Oberstufe I (5.–6.)"
+},
+{
+"nr": 113,
+"n": "Meixner Louisa",
+"s": "Gymnasium Lienz",
+"k": "Oberstufe II (7.–9.)",
+"w": 1
+},
+{
+"nr": 114,
+"n": "Mema Adis",
+"s": "EWF Klösterle",
+"k": "Oberstufe I (5.–6.)"
+},
+{
+"nr": 115,
+"n": "Milenova Mira",
+"s": "HAK Lienz",
+"k": "Oberstufe I (5.–6.)",
+"w": 1
+},
+{
+"nr": 116,
+"n": "Moser Leon",
+"s": "MS Nußdorf-Debant",
+"k": "1. Klassen"
+},
+{
+"nr": 117,
+"n": "Moser Nevio",
+"s": "MS Nußdorf-Debant",
+"k": "2. Klassen"
+},
+{
+"nr": 118,
+"n": "Mühlburger Jonas",
+"s": "Gymnasium Lienz",
+"k": "Oberstufe I (5.–6.)"
+},
+{
+"nr": 119,
+"n": "Mühlmann Lou",
+"s": "Gymnasium Lienz",
+"k": "2. Klassen"
+},
+{
+"nr": 120,
+"n": "Mutschlechner Leo",
+"s": "MS Egger Lienz",
+"k": "2. Klassen"
+},
+{
+"nr": 121,
+"n": "Niederkofler Aaliyah",
+"s": "HAK Lienz",
+"k": "Oberstufe I (5.–6.)",
+"w": 1
+},
+{
+"nr": 122,
+"n": "Nuraliyeva Hava",
+"s": "Gymnasium Lienz",
+"k": "3. Klassen",
+"w": 1
+},
+{
+"nr": 123,
+"n": "Oberhuber Matteo",
+"s": "Gymnasium Lienz",
+"k": "4. Klassen"
+},
+{
+"nr": 124,
+"n": "Ortner Jeremias",
+"s": "HTL Lienz",
+"k": "Oberstufe II (7.–9.)"
+},
+{
+"nr": 125,
+"n": "Ortner Leonie",
+"s": "HAK Lienz",
+"k": "Oberstufe I (5.–6.)",
+"w": 1
+},
+{
+"nr": 126,
+"n": "Ortner Marai",
+"s": "MS Matrei",
+"k": "1. Klassen",
+"w": 1
+},
+{
+"nr": 127,
+"n": "Ortner-Trebo Felix",
+"s": "Gymnasium Lienz",
+"k": "4. Klassen"
+},
+{
+"nr": 128,
+"n": "Panzl Luca",
+"s": "HAK Lienz",
+"k": "Oberstufe I (5.–6.)"
+},
+{
+"nr": 129,
+"n": "Patasy Karol",
+"s": "HTL Lienz",
+"k": "Oberstufe I (5.–6.)"
+},
+{
+"nr": 130,
+"n": "Patterer Noah",
+"s": "Gymnasium Lienz",
+"k": "Oberstufe I (5.–6.)"
+},
+{
+"nr": 131,
+"n": "Pedarnig Ines",
+"s": "Gymnasium Lienz",
+"k": "1. Klassen",
+"w": 1
+},
+{
+"nr": 132,
+"n": "Pedarnig Maximilian",
+"s": "Gymnasium Lienz",
+"k": "3. Klassen"
+},
+{
+"nr": 133,
+"n": "Pedarnig Teresa",
+"s": "Gymnasium Lienz",
+"k": "1. Klassen",
+"w": 1
+},
+{
+"nr": 134,
+"n": "Perchtold Paul",
+"s": "HAK Lienz",
+"k": "Oberstufe I (5.–6.)"
+},
+{
+"nr": 135,
+"n": "Pisecker Benjamin",
+"s": "MS Egger Lienz",
+"k": "1. Klassen"
+},
+{
+"nr": 136,
+"n": "Plangger Gabriel",
+"s": "Gymnasium Lienz",
+"k": "Oberstufe I (5.–6.)"
+},
+{
+"nr": 137,
+"n": "Pramstaller David",
+"s": "HTL Lienz",
+"k": "Oberstufe I (5.–6.)"
+},
+{
+"nr": 138,
+"n": "Pramstaller Thomas",
+"s": "MS Lienz Nord",
+"k": "3. Klassen"
+},
+{
+"nr": 139,
+"n": "Prentner Janis",
+"s": "HTL Lienz",
+"k": "Oberstufe I (5.–6.)"
+},
+{
+"nr": 140,
+"n": "Presslaber Lukas",
+"s": "HTL Lienz",
+"k": "Oberstufe I (5.–6.)"
+},
+{
+"nr": 141,
+"n": "Prünster Paul",
+"s": "MS Egger Lienz",
+"k": "3. Klassen"
+},
+{
+"nr": 142,
+"n": "Putzhuber Alexander",
+"s": "Gymnasium Lienz",
+"k": "1. Klassen"
+},
+{
+"nr": 143,
+"n": "Radloff Fenja",
+"s": "HAK Lienz",
+"k": "Oberstufe I (5.–6.)",
+"w": 1
+},
+{
+"nr": 144,
+"n": "Rainer Amely",
+"s": "MS Matrei",
+"k": "1. Klassen",
+"w": 1
+},
+{
+"nr": 145,
+"n": "Rainer Elia",
+"s": "HAK Lienz",
+"k": "Oberstufe I (5.–6.)"
+},
+{
+"nr": 146,
+"n": "Rainer Theodor",
+"s": "Gymnasium Lienz",
+"k": "4. Klassen"
+},
+{
+"nr": 147,
+"n": "Reiterer Paul",
+"s": "Gymnasium Lienz",
+"k": "4. Klassen"
+},
+{
+"nr": 148,
+"n": "Reiterer Peter",
+"s": "Gymnasium Lienz",
+"k": "1. Klassen"
+},
+{
+"nr": 149,
+"n": "Riedler Felix",
+"s": "HAK Lienz",
+"k": "Oberstufe I (5.–6.)",
+"ab": 1
+},
+{
+"nr": 150,
+"n": "Riepler Tobias",
+"s": "HAK Lienz",
+"k": "Oberstufe I (5.–6.)"
+},
+{
+"nr": 151,
+"n": "Rohrer Leo",
+"s": "HTL Lienz",
+"k": "Oberstufe II (7.–9.)"
+},
+{
+"nr": 152,
+"n": "Romero Dustin",
+"s": "MS Egger Lienz",
+"k": "1. Klassen"
+},
+{
+"nr": 153,
+"n": "Schafer Michael",
+"s": "Gymnasium Lienz",
+"k": "Oberstufe I (5.–6.)"
+},
+{
+"nr": 154,
+"n": "Schaller Louis",
+"s": "HAK Lienz",
+"k": "Oberstufe I (5.–6.)"
+},
+{
+"nr": 155,
+"n": "Schneider Joona",
+"s": "Gymnasium Lienz",
+"k": "2. Klassen"
+},
+{
+"nr": 156,
+"n": "Schwaiger Gabriel",
+"s": "HTL Lienz",
+"k": "Oberstufe II (7.–9.)"
+},
+{
+"nr": 157,
+"n": "Sohm Laurin",
+"s": "MS Egger Lienz",
+"k": "2. Klassen"
+},
+{
+"nr": 158,
+"n": "Sommer Raphael",
+"s": "HAK Lienz",
+"k": "Oberstufe I (5.–6.)"
+},
+{
+"nr": 159,
+"n": "Stadler Leo",
+"s": "MS Matrei",
+"k": "1. Klassen"
+},
+{
+"nr": 160,
+"n": "Staffler Chiara",
+"s": "HAK Lienz",
+"k": "Oberstufe I (5.–6.)",
+"w": 1
+},
+{
+"nr": 161,
+"n": "Steiner Benjamin",
+"s": "Gymnasium Lienz",
+"k": "2. Klassen"
+},
+{
+"nr": 162,
+"n": "Steiner Matthias",
+"s": "MS Matrei",
+"k": "3. Klassen"
+},
+{
+"nr": 163,
+"n": "Steiner Phillip",
+"s": "Gymnasium Lienz",
+"k": "Oberstufe I (5.–6.)"
+},
+{
+"nr": 164,
+"n": "Steininger Filippa",
+"s": "Gymnasium Lienz",
+"k": "1. Klassen",
+"w": 1
+},
+{
+"nr": 165,
+"n": "Stolper Yaron",
+"s": "VS Debant",
+"k": "Volksschulen"
+},
+{
+"nr": 166,
+"n": "Stuto Anita",
+"s": "Gymnasium Lienz",
+"k": "2. Klassen",
+"w": 1
+},
+{
+"nr": 167,
+"n": "Suntinger Marlon",
+"s": "HTL Lienz",
+"k": "Oberstufe II (7.–9.)"
+},
+{
+"nr": 168,
+"n": "Tabernig Felix",
+"s": "HTL Lienz",
+"k": "Oberstufe II (7.–9.)"
+},
+{
+"nr": 169,
+"n": "Tegischer Marian",
+"s": "Gymnasium Lienz",
+"k": "4. Klassen"
+},
+{
+"nr": 170,
+"n": "Theresiak Sofia",
+"s": "MS Matrei",
+"k": "3. Klassen",
+"w": 1
+},
+{
+"nr": 171,
+"n": "Thor Julian",
+"s": "Gymnasium Lienz",
+"k": "1. Klassen"
+},
+{
+"nr": 172,
+"n": "Trost Liam",
+"s": "MS Matrei",
+"k": "3. Klassen"
+},
+{
+"nr": 173,
+"n": "Ulyanenkov Alexander",
+"s": "Gymnasium Lienz",
+"k": "1. Klassen"
+},
+{
+"nr": 174,
+"n": "Unterlechner Léon",
+"s": "Gymnasium Lienz",
+"k": "4. Klassen"
+},
+{
+"nr": 175,
+"n": "Unterweger Marco",
+"s": "HAK Lienz",
+"k": "Oberstufe I (5.–6.)"
+},
+{
+"nr": 176,
+"n": "Unterweger Moritz",
+"s": "HTL Lienz",
+"k": "Oberstufe II (7.–9.)"
+},
+{
+"nr": 177,
+"n": "Unterweger Noah",
+"s": "MS Matrei",
+"k": "4. Klassen"
+},
+{
+"nr": 178,
+"n": "Uprimny Fausto",
+"s": "Gymnasium Lienz",
+"k": "4. Klassen"
+},
+{
+"nr": 179,
+"n": "Uprimny Yannick",
+"s": "Gymnasium Lienz",
+"k": "Oberstufe II (7.–9.)"
+},
+{
+"nr": 180,
+"n": "Wallner Marco",
+"s": "Gymnasium Lienz",
+"k": "Oberstufe I (5.–6.)"
+},
+{
+"nr": 181,
+"n": "Weiler Max",
+"s": "Gymnasium Lienz",
+"k": "4. Klassen"
+},
+{
+"nr": 182,
+"n": "Wibmer Oskar",
+"s": "MS Matrei",
+"k": "1. Klassen"
+},
+{
+"nr": 183,
+"n": "Wiesler Dean",
+"s": "Gymnasium Lienz",
+"k": "1. Klassen"
+},
+{
+"nr": 184,
+"n": "Wilhelmer Sebastian",
+"s": "HAK Lienz",
+"k": "Oberstufe I (5.–6.)"
+},
+{
+"nr": 185,
+"n": "Wojdolowicz Stefan",
+"s": "HTL Lienz",
+"k": "Oberstufe I (5.–6.)"
+},
+{
+"nr": 186,
+"n": "Wolsegger Elsa",
+"s": "Gymnasium Lienz",
+"k": "1. Klassen",
+"w": 1
+},
+{
+"nr": 187,
+"n": "Zanon Elijah",
+"s": "HAK Lienz",
+"k": "Oberstufe I (5.–6.)"
+},
+{
+"nr": 188,
+"n": "Zimmermann Nils",
+"s": "HAK Lienz",
+"k": "Oberstufe I (5.–6.)"
+}
+]
+}
