@@ -5,9 +5,9 @@
    "jahr": "2026/27",
    "titel": "26. Osttiroler Weihnachtsschachturnier",
    "kategorie": "Weihnachtsturnier",
-   "vorschau": "assets/archiv/vorschau/2026-27_26-weihnachtsschachturnier-2026-v2.jpg",
+   "vorschau": "assets/archiv/vorschau/2026-27_26-weihnachtsschachturnier-2026-v3.jpg",
    "auszug": "Rekord beim Weihnachtsschachturnier: 176 Schüler:innen aus 14 Schulen spielten im Gym Lienz um Pokale, Medaillen und Sachpreise – Ernesto Squasi gewann denkbar knapp vor Raphael Meier.",
-   "bilder": 9,
+   "bilder": 15,
    "bloecke": [
     {
      "t": "p",
@@ -33,7 +33,7 @@
      "t": "img",
      "i": [
       {
-       "src": "assets/archiv/2026-27/26-weihnachtsschachturnier-2026-gesamtfoto.jpg",
+       "src": "assets/archiv/2026-27/26-weihnachtsschachturnier-2026-gesamtfoto2.jpg",
        "alt": "Alle Preisträger:innen des 26. Osttiroler Weihnachtsschachturniers auf der Bühne"
       }
      ],
@@ -42,6 +42,16 @@
     {
      "t": "h",
      "x": "Gesamtwertung"
+    },
+    {
+     "t": "img",
+     "i": [
+      {
+       "src": "assets/archiv/2026-27/26-weihnachtsschachturnier-2026-foto-gesamtsieger.jpg",
+       "alt": "Siegerehrung für den Gesamtsieger Ernesto Squasi"
+      }
+     ],
+     "c": "Gesamtsieger Ernesto Squasi bei der Siegerehrung"
     },
     {
      "t": "p",
@@ -59,6 +69,16 @@
      "x": "Volksschulen"
     },
     {
+     "t": "img",
+     "i": [
+      {
+       "src": "assets/archiv/2026-27/26-weihnachtsschachturnier-2026-foto-vs.jpg",
+       "alt": "Siegerehrung Volksschulen"
+      }
+     ],
+     "c": ""
+    },
+    {
      "t": "ti",
      "x": [
       "In der Volksschulkategorie wiederholte sich ein vertrauter Name: Gregor Stadler (VS Nikolsdorf), im Vorjahr noch Zweiter, holte sich mit 6 Punkten den Kategoriesieg und landete damit im Gesamtklassement auf dem ausgezeichneten 18. Platz. Unter anderem gewann er in der 7. Runde das Bruderduell gegen Konstantin.",
@@ -74,6 +94,16 @@
     {
      "t": "h",
      "x": "1. Klassen"
+    },
+    {
+     "t": "img",
+     "i": [
+      {
+       "src": "assets/archiv/2026-27/26-weihnachtsschachturnier-2026-foto-1kl.jpg",
+       "alt": "Siegerehrung 1. Klassen"
+      }
+     ],
+     "c": ""
     },
     {
      "t": "ti",
@@ -142,6 +172,16 @@
      "x": "5. und 6. Klassen"
     },
     {
+     "t": "img",
+     "i": [
+      {
+       "src": "assets/archiv/2026-27/26-weihnachtsschachturnier-2026-foto-56kl.jpg",
+       "alt": "Siegerehrung 5. und 6. Klassen"
+      }
+     ],
+     "c": ""
+    },
+    {
      "t": "ti",
      "x": [
       "Die 5. und 6. Klassen waren mit 58 Spieler:innen die mit Abstand größte Kategorie – vor allem dank der vielen Teilnehmer:innen aus HAK und HTL. Den Sieg holte sich Markus Amon (Gym), der im Vorjahr noch die 4. Klassen gewonnen hatte, mit 7,5 Punkten und Gesamtrang drei.",
@@ -159,6 +199,16 @@
      "x": "7. bis 9. Klassen"
     },
     {
+     "t": "img",
+     "i": [
+      {
+       "src": "assets/archiv/2026-27/26-weihnachtsschachturnier-2026-foto-79kl.jpg",
+       "alt": "Siegerehrung 7. bis 9. Klassen"
+      }
+     ],
+     "c": ""
+    },
+    {
      "t": "ti",
      "x": [
       "In der ältesten Kategorie lieferten sich Ernesto Squasi und Raphael Meier das bereits beschriebene Duell um den Gesamtsieg – beide mit 8,5 Punkten, getrennt nur durch einen halben Buchholz-Punkt. Den dritten Platz holte sich Rafaela Theurl (Gym) mit 7 Punkten, vor Viktor Zeiner von der HTL, der ebenfalls 7 Punkte erreichte."
@@ -173,6 +223,16 @@
     {
      "t": "h",
      "x": "Beste Damen"
+    },
+    {
+     "t": "img",
+     "i": [
+      {
+       "src": "assets/archiv/2026-27/26-weihnachtsschachturnier-2026-foto-damen.jpg",
+       "alt": "Siegerehrung Beste Damen"
+      }
+     ],
+     "c": ""
     },
     {
      "t": "ti",
