@@ -200,7 +200,7 @@ Lehrkräfte als „Prof. Nachname“ bzw. im Impressum mit vollem Titel.
 - [ ] Termine Bezirksfinale und Landesfinale 2026/27 in `data/termine.json` eintragen.
 - [ ] Hinweis-Kasten Weihnachtsturnier nach dem 21.12.2026 von der Startseite nehmen.
 - [ ] Online-Anmeldungen Weihnachtsturnier bis 21.01.2027 am Server löschen (`/srv/feedback/anmeldungen.jsonl`).
-- [ ] Startrangliste Weihnachtsturnier (`data/startliste-weihnachtsturnier-2026.json`, Abschnitt `#startliste`, `assets/js/startliste.js`) nach dem Turnier entfernen oder durch die Ergebnisse ersetzen. Erzeugt mit `11_Schach/Swiss-Manager/werkzeuge/startliste_homepage.py`; Einwand gegen einen Namen → dort in `ABGEMELDET` bzw. Datei bearbeiten, sofort neu erzeugen und veröffentlichen. Oben auf der Seite stehen drei Unterlagen nebeneinander (`#unterlagen`): Ausschreibung, **Turnierinfo** (`assets/turniere/weihnachtsturnier-2026-turnierinfo.pdf`, erzeugt mit `werkzeuge/turnierinfo_pdf.py`, enthält die Zahl der Anmeldungen) und Zeitplan. Ändert sich die Zahl der Anmeldungen: `startliste_homepage.py`, dann `turnierinfo_pdf.py` laufen lassen und die Zahl im Kasten von `index.html` anpassen.
+- [x] Startrangliste Weihnachtsturnier 2026 am 21.12.2026 entfernt (JSON und `startliste.js` gelöscht, Abschnitt `#ergebnisse` verweist auf chess-results). Wiederherstellen aus dem Git-Verlauf, falls die Startliste fürs nächste Jahr gebraucht wird (Skript `werkzeuge/startliste_homepage.py`).
 - [ ] Eigene Partien (Landes-/Bundesfinale) in `data/partien.json` ergänzen.
 - [ ] Anfänger:innen-Listen 2022/23–2024/25 fehlen (schon auf der alten Seite).
 
