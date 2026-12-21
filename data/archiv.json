@@ -1,6 +1,156 @@
 {
  "berichte": [
   {
+   "id": "2026-27/26-weihnachtsschachturnier-2026",
+   "jahr": "2026/27",
+   "titel": "26. Osttiroler Weihnachtsschachturnier",
+   "kategorie": "Weihnachtsturnier",
+   "vorschau": "assets/archiv/vorschau/2026-27_26-weihnachtsschachturnier-2026.jpg",
+   "auszug": "Rekord beim Weihnachtsschachturnier: 176 Schüler:innen aus 14 Schulen spielten im Gym Lienz um Pokale, Medaillen und Sachpreise – Ernesto Squasi gewann denkbar knapp vor Raphael Meier.",
+   "bilder": 1,
+   "bloecke": [
+    {
+     "t": "p",
+     "x": [
+      "Am 21. Dezember 2026 war es wieder so weit: Das 26. Osttiroler Weihnachtsschachturnier verwandelte das Gymnasium Lienz einen ganzen Schultag lang in das größte Schachzentrum der Region.",
+      "Und es wurde ein Turnier der Rekorde: 176 Schüler:innen aus 14 Schulen aus Osttirol und Oberkärnten saßen an den Brettern – 65 mehr als im Vorjahr. Neben dem Gymnasium mit 87 Spieler:innen stellten die HAK Lienz (27) und die HTL Lienz (22) die größten Gruppen, dazu kamen unter anderem die MS Egger, die MS Matrei, die MS Nußdorf-Debant, die MS Nord, das BORG, die PTS sowie mehrere Volksschulen.",
+      "Gespielt wurden 9 Runden nach dem Schweizer System mit jeweils 15 Minuten Bedenkzeit pro Spieler:in und Partie. Von der Volksschule bis zur Abschlussklasse traten alle im selben Bewerb gegeneinander an – Konzentration, Zeitdruck und viele spannende Partien prägten den Tag bis zur letzten Runde.",
+      "Ein großes Dankeschön gilt allen Schülerinnen und Schülern für ihre Fairness und Begeisterung, den Helfer:innen am Kartentisch, am Buffet und bei der Ergebnisannahme, dem Schachklub Lienz für das geliehene Material und der Lienzer Sparkasse für die tollen Sachpreise."
+     ]
+    },
+    {
+     "t": "img",
+     "i": [
+      {
+       "src": "assets/archiv/2026-27/26-weihnachtsschachturnier-2026-01.jpg",
+       "alt": "Alle Preisträger:innen des 26. Osttiroler Weihnachtsschachturniers auf der Bühne"
+      }
+     ],
+     "c": "Alle Preisträger:innen des 26. Osttiroler Weihnachtsschachturniers"
+    },
+    {
+     "t": "h",
+     "x": "Gesamtwertung"
+    },
+    {
+     "t": "p",
+     "x": [
+      "An der Spitze lieferten sich zwei Spieler des Gymnasiums ein Duell auf Augenhöhe: Ernesto Squasi und Raphael Meier blieben beide ungeschlagen und erzielten je 8,5 Punkte aus 9 Partien. Ihr direktes Aufeinandertreffen in der 6. Runde endete remis. Die Entscheidung fiel erst in der Feinwertung – mit 55,5 zu 55 Buchholz-Punkten hatte Ernesto um einen halben Punkt die stärkeren Gegner und holte sich damit nach 2024 zum zweiten Mal den Gesamtsieg.",
+      "Platz drei ging an Markus Amon (Gym) mit 7,5 Punkten, der nur gegen Raphael verlor und gegen Tobias Messner remis spielte. Punktegleich auf Platz vier folgte Tobias Messner von der HTL als bester Spieler einer Gastschule."
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Kategorien"
+    },
+    {
+     "t": "h",
+     "x": "Volksschulen"
+    },
+    {
+     "t": "p",
+     "x": [
+      "In der Volksschulkategorie wiederholte sich ein vertrauter Name: Gregor Stadler (VS Nikolsdorf), im Vorjahr noch Zweiter, holte sich mit 6 Punkten den Kategoriesieg und landete damit im Gesamtklassement auf dem ausgezeichneten 18. Platz. Unter anderem gewann er in der 7. Runde das Bruderduell gegen Konstantin.",
+      "Die Plätze zwei und drei gingen an die VS Michael Gamper: Mathias und Sebastian Freiberger erzielten jeweils starke 5,5 Punkte. Dahinter folgten Hugo Koban und Yaron Stolper von der VS Debant mit je 4 Punkten."
+     ]
+    },
+    {
+     "t": "h",
+     "x": "1. Klassen"
+    },
+    {
+     "t": "p",
+     "x": [
+      "Die 1. Klassen waren mit 26 Spieler:innen stark vertreten. Den Sieg holte sich Konstantin Stadler (Gym), der Vorjahressieger der Volksschulkategorie. Mit 7 Punkten erreichte er als Erstklässler den 7. Platz in der Gesamtwertung – eine herausragende Leistung in einem Feld mit vielen Oberstufenspieler:innen.",
+      "Auf Platz zwei folgte Fridolin Geiger von der MS Abfaltersbach mit 6 Punkten. Den dritten Platz sicherte sich Filippa Steininger (Gym), ebenfalls mit 6 Punkten – sie hatte schon im Vorjahr als Volksschülerin aufhorchen lassen. Peter Reiterer und Alexander Ulyanenkov (beide Gym) verpassten mit je 5 Punkten das Podest nur knapp."
+     ]
+    },
+    {
+     "t": "h",
+     "x": "2. Klassen"
+    },
+    {
+     "t": "p",
+     "x": [
+      "Spannender hätte es in den 2. Klassen kaum sein können: Gleich fünf Spieler:innen erreichten 6 Punkte, sodass die Feinwertung entscheiden musste. Ganz oben stand am Ende Markus Mayerl von der MS Nußdorf-Debant. Martin Ivanov und David Lamprecht (beide Gym) belegten die Plätze zwei und drei, knapp dahinter Benjamin Steiner und Anita Stuto – ebenfalls mit 6 Punkten."
+     ]
+    },
+    {
+     "t": "h",
+     "x": "3. Klassen"
+    },
+    {
+     "t": "p",
+     "x": [
+      "In den 3. Klassen setzte sich Valentin Steininger (Gym) mit 6,5 Punkten durch und belegte damit sogar den 11. Platz im Gesamtklassement. Platz zwei ging an David Löschnig von der MS Nußdorf-Debant, Platz drei an Timo Unterasinger von der MS Nord, den Vorjahressieger der 2. Klassen – beide mit 6 Punkten. Auch die MS Egger war mit Yusuf Makhamaev und Raphael Krautgasser (je 5,5 Punkte) knapp hinter dem Podest vertreten."
+     ]
+    },
+    {
+     "t": "h",
+     "x": "4. Klassen"
+    },
+    {
+     "t": "p",
+     "x": [
+      "Simon Stocker (Gym), im Vorjahr Sieger der 3. Klassen, holte sich auch heuer seine Kategorie: Mit 6,5 Punkten und der höchsten Buchholz-Wertung des gesamten Turniers wurde er Erster seiner Kategorie und Zehnter in der Gesamtwertung. Punktegleich folgte Paul Reiterer auf Platz zwei, Fausto Uprimny erreichte mit 6 Punkten den dritten Rang.",
+      "Bemerkenswert war auch Elija Scheiber: Obwohl er zwei Runden aussetzen musste, kam er noch auf 6 Punkte und Platz vier."
+     ]
+    },
+    {
+     "t": "h",
+     "x": "5. und 6. Klassen"
+    },
+    {
+     "t": "p",
+     "x": [
+      "Die 5. und 6. Klassen waren mit 58 Spieler:innen die mit Abstand größte Kategorie – vor allem dank der vielen Teilnehmer:innen aus HAK und HTL. Den Sieg holte sich Markus Amon (Gym), der im Vorjahr noch die 4. Klassen gewonnen hatte, mit 7,5 Punkten und Gesamtrang drei.",
+      "Platz zwei ging an Tobias Messner (HTL Lienz), der ebenfalls 7,5 Punkte erzielte. Benjamin Ladstätter (Gym) wurde mit 7 Punkten Dritter, punktegleich mit Marco Unterweger, dem besten Spieler der HAK."
+     ]
+    },
+    {
+     "t": "h",
+     "x": "7. bis 9. Klassen"
+    },
+    {
+     "t": "p",
+     "x": [
+      "In der ältesten Kategorie lieferten sich Ernesto Squasi und Raphael Meier das bereits beschriebene Duell um den Gesamtsieg – beide mit 8,5 Punkten, getrennt nur durch einen halben Buchholz-Punkt. Den dritten Platz holte sich Rafaela Theurl (Gym) mit 7 Punkten, vor Viktor Zeiner von der HTL, der ebenfalls 7 Punkte erreichte."
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Beste Damen"
+    },
+    {
+     "t": "p",
+     "x": [
+      "Die Wertung der besten Dame ging auch heuer an Rafaela Theurl. Mit 7 Punkten erreichte sie Gesamtrang acht und bewies einmal mehr, dass sie zu den stärksten Spieler:innen der Region zählt.",
+      "Dahinter überzeugten zwei junge Spielerinnen des Gymnasiums mit je 6 Punkten: Filippa Steininger aus der 1. Klasse auf Platz zwei und Anita Stuto aus der 2. Klasse auf Platz drei. Anita hatte im Vorjahr ihr erstes Turnier gespielt – ihre Entwicklung seither ist beeindruckend."
+     ]
+    },
+    {
+     "t": "h",
+     "x": "Endstand und Ausschreibung"
+    },
+    {
+     "t": "doc",
+     "href": "assets/archiv/2026-27/26-weihnachtsschachturnier-2026-endstand.pdf",
+     "x": "Endstand aller 176 Spieler:innen"
+    },
+    {
+     "t": "doc",
+     "href": "assets/turniere/weihnachtsturnier-2026-ausschreibung.pdf",
+     "x": "Ausschreibung 26. Weihnachtsschachturnier"
+    },
+    {
+     "t": "p",
+     "x": [
+      "Weitere Fotos vom Turniertag folgen."
+     ]
+    }
+   ]
+  },
+  {
    "id": "2025-26/bundesfinale-maedchen",
    "jahr": "2025/26",
    "titel": "Schulschach Bundesfinale Mädchen 2026",
