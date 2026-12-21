@@ -7,7 +7,7 @@
    "kategorie": "Weihnachtsturnier",
    "vorschau": "assets/archiv/vorschau/2026-27_26-weihnachtsschachturnier-2026.jpg",
    "auszug": "Rekord beim Weihnachtsschachturnier: 176 Schüler:innen aus 14 Schulen spielten im Gym Lienz um Pokale, Medaillen und Sachpreise – Ernesto Squasi gewann denkbar knapp vor Raphael Meier.",
-   "bilder": 1,
+   "bilder": 9,
    "bloecke": [
     {
      "t": "p",
@@ -48,10 +48,16 @@
      "x": "Volksschulen"
     },
     {
-     "t": "p",
+     "t": "ti",
      "x": [
       "In der Volksschulkategorie wiederholte sich ein vertrauter Name: Gregor Stadler (VS Nikolsdorf), im Vorjahr noch Zweiter, holte sich mit 6 Punkten den Kategoriesieg und landete damit im Gesamtklassement auf dem ausgezeichneten 18. Platz. Unter anderem gewann er in der 7. Runde das Bruderduell gegen Konstantin.",
       "Die Plätze zwei und drei gingen an die VS Michael Gamper: Mathias und Sebastian Freiberger erzielten jeweils starke 5,5 Punkte. Dahinter folgten Hugo Koban und Yaron Stolper von der VS Debant mit je 4 Punkten."
+     ],
+     "i": [
+      {
+       "src": "assets/archiv/2026-27/26-weihnachtsschachturnier-2026-03.jpg",
+       "alt": "Tabelle Kategorie Volksschulen"
+      }
      ]
     },
     {
@@ -59,10 +65,16 @@
      "x": "1. Klassen"
     },
     {
-     "t": "p",
+     "t": "ti",
      "x": [
       "Die 1. Klassen waren mit 26 Spieler:innen stark vertreten. Den Sieg holte sich Konstantin Stadler (Gym), der Vorjahressieger der Volksschulkategorie. Mit 7 Punkten erreichte er als Erstklässler den 7. Platz in der Gesamtwertung – eine herausragende Leistung in einem Feld mit vielen Oberstufenspieler:innen.",
       "Auf Platz zwei folgte Fridolin Geiger von der MS Abfaltersbach mit 6 Punkten. Den dritten Platz sicherte sich Filippa Steininger (Gym), ebenfalls mit 6 Punkten – sie hatte schon im Vorjahr als Volksschülerin aufhorchen lassen. Peter Reiterer und Alexander Ulyanenkov (beide Gym) verpassten mit je 5 Punkten das Podest nur knapp."
+     ],
+     "i": [
+      {
+       "src": "assets/archiv/2026-27/26-weihnachtsschachturnier-2026-04.jpg",
+       "alt": "Tabelle Kategorie 1. Klassen"
+      }
      ]
     },
     {
@@ -70,9 +82,15 @@
      "x": "2. Klassen"
     },
     {
-     "t": "p",
+     "t": "ti",
      "x": [
       "Spannender hätte es in den 2. Klassen kaum sein können: Gleich fünf Spieler:innen erreichten 6 Punkte, sodass die Feinwertung entscheiden musste. Ganz oben stand am Ende Markus Mayerl von der MS Nußdorf-Debant. Martin Ivanov und David Lamprecht (beide Gym) belegten die Plätze zwei und drei, knapp dahinter Benjamin Steiner und Anita Stuto – ebenfalls mit 6 Punkten."
+     ],
+     "i": [
+      {
+       "src": "assets/archiv/2026-27/26-weihnachtsschachturnier-2026-05.jpg",
+       "alt": "Tabelle Kategorie 2. Klassen"
+      }
      ]
     },
     {
@@ -80,9 +98,15 @@
      "x": "3. Klassen"
     },
     {
-     "t": "p",
+     "t": "ti",
      "x": [
       "In den 3. Klassen setzte sich Valentin Steininger (Gym) mit 6,5 Punkten durch und belegte damit sogar den 11. Platz im Gesamtklassement. Platz zwei ging an David Löschnig von der MS Nußdorf-Debant, Platz drei an Timo Unterasinger von der MS Nord, den Vorjahressieger der 2. Klassen – beide mit 6 Punkten. Auch die MS Egger war mit Yusuf Makhamaev und Raphael Krautgasser (je 5,5 Punkte) knapp hinter dem Podest vertreten."
+     ],
+     "i": [
+      {
+       "src": "assets/archiv/2026-27/26-weihnachtsschachturnier-2026-06.jpg",
+       "alt": "Tabelle Kategorie 3. Klassen"
+      }
      ]
     },
     {
@@ -90,10 +114,16 @@
      "x": "4. Klassen"
     },
     {
-     "t": "p",
+     "t": "ti",
      "x": [
       "Simon Stocker (Gym), im Vorjahr Sieger der 3. Klassen, holte sich auch heuer seine Kategorie: Mit 6,5 Punkten und der höchsten Buchholz-Wertung des gesamten Turniers wurde er Erster seiner Kategorie und Zehnter in der Gesamtwertung. Punktegleich folgte Paul Reiterer auf Platz zwei, Fausto Uprimny erreichte mit 6 Punkten den dritten Rang.",
       "Bemerkenswert war auch Elija Scheiber: Obwohl er zwei Runden aussetzen musste, kam er noch auf 6 Punkte und Platz vier."
+     ],
+     "i": [
+      {
+       "src": "assets/archiv/2026-27/26-weihnachtsschachturnier-2026-07.jpg",
+       "alt": "Tabelle Kategorie 4. Klassen"
+      }
      ]
     },
     {
@@ -101,10 +131,16 @@
      "x": "5. und 6. Klassen"
     },
     {
-     "t": "p",
+     "t": "ti",
      "x": [
       "Die 5. und 6. Klassen waren mit 58 Spieler:innen die mit Abstand größte Kategorie – vor allem dank der vielen Teilnehmer:innen aus HAK und HTL. Den Sieg holte sich Markus Amon (Gym), der im Vorjahr noch die 4. Klassen gewonnen hatte, mit 7,5 Punkten und Gesamtrang drei.",
       "Platz zwei ging an Tobias Messner (HTL Lienz), der ebenfalls 7,5 Punkte erzielte. Benjamin Ladstätter (Gym) wurde mit 7 Punkten Dritter, punktegleich mit Marco Unterweger, dem besten Spieler der HAK."
+     ],
+     "i": [
+      {
+       "src": "assets/archiv/2026-27/26-weihnachtsschachturnier-2026-08.jpg",
+       "alt": "Tabelle Kategorie 5. und 6. Klassen"
+      }
      ]
     },
     {
@@ -112,9 +148,15 @@
      "x": "7. bis 9. Klassen"
     },
     {
-     "t": "p",
+     "t": "ti",
      "x": [
       "In der ältesten Kategorie lieferten sich Ernesto Squasi und Raphael Meier das bereits beschriebene Duell um den Gesamtsieg – beide mit 8,5 Punkten, getrennt nur durch einen halben Buchholz-Punkt. Den dritten Platz holte sich Rafaela Theurl (Gym) mit 7 Punkten, vor Viktor Zeiner von der HTL, der ebenfalls 7 Punkte erreichte."
+     ],
+     "i": [
+      {
+       "src": "assets/archiv/2026-27/26-weihnachtsschachturnier-2026-09.jpg",
+       "alt": "Tabelle Kategorie 7. bis 9. Klassen"
+      }
      ]
     },
     {
@@ -122,10 +164,16 @@
      "x": "Beste Damen"
     },
     {
-     "t": "p",
+     "t": "ti",
      "x": [
       "Die Wertung der besten Dame ging auch heuer an Rafaela Theurl. Mit 7 Punkten erreichte sie Gesamtrang acht und bewies einmal mehr, dass sie zu den stärksten Spieler:innen der Region zählt.",
       "Dahinter überzeugten zwei junge Spielerinnen des Gymnasiums mit je 6 Punkten: Filippa Steininger aus der 1. Klasse auf Platz zwei und Anita Stuto aus der 2. Klasse auf Platz drei. Anita hatte im Vorjahr ihr erstes Turnier gespielt – ihre Entwicklung seither ist beeindruckend."
+     ],
+     "i": [
+      {
+       "src": "assets/archiv/2026-27/26-weihnachtsschachturnier-2026-10.jpg",
+       "alt": "Tabelle Beste Damen"
+      }
      ]
     },
     {
