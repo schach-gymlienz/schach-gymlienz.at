@@ -198,7 +198,7 @@ Lehrkräfte als „Prof. Nachname“ bzw. im Impressum mit vollem Titel.
 - [x] Teilnehmer:innen-Listen 2017/18–2025/26 von der alten Seite übernommen (Einverständnis zu Namen und Fotos liegt laut Schule vor).
 - [ ] Teilnehmer:innen 2026/27 in `data/teilnehmer.json` eintragen.
 - [ ] Termine Bezirksfinale und Landesfinale 2026/27 in `data/termine.json` eintragen.
-- [ ] Hinweis-Kasten Weihnachtsturnier nach dem 21.12.2026 von der Startseite nehmen.
+- [x] Hinweis-Kasten Weihnachtsturnier am 21.12.2026 von der Startseite genommen (der Bericht steht unter „Aktuelles“). Vorlage für 2027 im Git-Verlauf (Commit 4bfb257).
 - [ ] Online-Anmeldungen Weihnachtsturnier bis 21.01.2027 am Server löschen (`/srv/feedback/anmeldungen.jsonl`).
 - [x] Startrangliste Weihnachtsturnier 2026 am 21.12.2026 entfernt (JSON und `startliste.js` gelöscht, Abschnitt `#ergebnisse` verweist auf chess-results). Wiederherstellen aus dem Git-Verlauf, falls die Startliste fürs nächste Jahr gebraucht wird (Skript `werkzeuge/startliste_homepage.py`).
 - [ ] Eigene Partien (Landes-/Bundesfinale) in `data/partien.json` ergänzen.

@@ -66,11 +66,13 @@
     draw();
   }
 
-  /* Startseite: die neuesten Berichte (oberste Einträge in archiv.json), data-limit = Anzahl */
+  /* Startseite: die neuesten Berichte (oberste Einträge in archiv.json).
+     data-limit = Anzahl, data-offset = wie viele oben überspringen, data-stil="gross" = eine breite Karte */
   function renderNeueste(el, data) {
-    var n = +(el.getAttribute("data-limit") || 3);
-    el.innerHTML = '<div class="archive-grid">' + data.berichte.slice(0, n).map(function (b) {
-      return '<a class="report-card" href="bericht.html?b=' + encodeURIComponent(b.id) + '">' +
+    var n = +(el.getAttribute("data-limit") || 3), ab = +(el.getAttribute("data-offset") || 0);
+    var gross = el.getAttribute("data-stil") === "gross";
+    el.innerHTML = '<div class="' + (gross ? "report-feature" : "archive-grid") + '">' + data.berichte.slice(ab, ab + n).map(function (b) {
+      return '<a class="report-card' + (gross ? " report-card-gross" : "") + '" href="bericht.html?b=' + encodeURIComponent(b.id) + '">' +
         (b.vorschau ? '<img src="' + esc(b.vorschau) + '" alt="" loading="lazy">' : '<div class="noimg" aria-hidden="true">♞</div>') +
         '<div class="rc-body"><span class="kicker">' + esc(b.kategorie) + " · " + esc(b.jahr) + "</span><h3>" + esc(b.titel) + '</h3><p class="muted small">' + esc(b.auszug) + "</p></div></a>";
     }).join("") + "</div>";
@@ -101,10 +103,10 @@
   }
 
   document.addEventListener("DOMContentLoaded", function () {
-    var liste = document.querySelector('[data-archiv="liste"]'), bericht = document.querySelector('[data-archiv="bericht"]'), neu = document.querySelector('[data-archiv="neueste"]');
+    var liste = document.querySelector('[data-archiv="liste"]'), bericht = document.querySelector('[data-archiv="bericht"]'), neue = document.querySelectorAll('[data-archiv="neueste"]'), neu = neue[0];
     if (!liste && !bericht && !neu) return;
     fetch(DATA_URL, { cache: "no-cache" }).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
-      .then(function (data) { if (liste) renderListe(liste, data); if (bericht) renderBericht(bericht, data); if (neu) renderNeueste(neu, data); })
+      .then(function (data) { if (liste) renderListe(liste, data); if (bericht) renderBericht(bericht, data); Array.prototype.forEach.call(neue, function (e) { renderNeueste(e, data); }); })
       .catch(function () { (liste || bericht || neu).innerHTML = '<p class="notice">Das Archiv konnte gerade nicht geladen werden. Bitte die Seite neu laden.</p>'; });
   });
 })();
