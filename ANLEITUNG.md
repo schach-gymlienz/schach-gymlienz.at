@@ -144,7 +144,9 @@ Kategorie 1 „Vorbereiten und zuschlagen“ (30 Aufgaben) stammt aus der Mega D
     { "t": "h", "x": "Zwischenüberschrift" },
     { "t": "img", "i": [{ "src": "assets/archiv/2026-27/weihnachtsturnier-01.jpg", "alt": "Bildbeschreibung" }], "c": "Bildunterschrift" },
     { "t": "ti", "x": ["Text neben einem Bild …"], "i": [{ "src": "…", "alt": "…" }] },
-    { "t": "gal", "i": [{ "src": "…", "alt": "…" }, { "src": "…", "alt": "…" }] }
+    { "t": "gal", "i": [{ "src": "…", "alt": "…" }, { "src": "…", "alt": "…" }] },
+    { "t": "vid", "src": "assets/archiv/2026-27/….mp4", "poster": "….jpg", "c": "Bildunterschrift" },
+    { "t": "doc", "href": "assets/archiv/2026-27/….pdf", "x": "Linktext" }
   ] }
 ```
    Kategorien: `Schulturniere`, `Weihnachtsturnier`, `Osttirol`, `Alpen-Adria`, `Landesfinale`, `Bundesfinale`.

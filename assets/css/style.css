@@ -456,3 +456,6 @@ table.cross { border-collapse: separate; border-spacing: 0 4px; width: 100%; min
 .dokument b { font-family: var(--font-display); font-size: 19px; color: var(--navy); }
 .dokument span { font-size: 14px; color: var(--muted); }
 .dokument:hover b { color: var(--red); }
+
+/* Video im Bericht (Archiv-Block "vid") */
+figure.vid video { width: 100%; aspect-ratio: 16 / 9; border-radius: 10px; background: #000; display: block; }

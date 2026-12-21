@@ -90,6 +90,7 @@
       else if (x.t === "ti") out += '<div class="text-img">' + (x.i && x.i[0] ? fig(x.i[0]) : "") + x.x.map(function (p) { return "<p>" + nl(p) + "</p>"; }).join("") + "</div>" + linkList(x.l);
       else if (x.t === "img") out += x.i.map(function (i) { return fig(i, x.c); }).join("");
       else if (x.t === "gal") out += '<div class="gallery">' + x.i.map(function (i) { return fig(i); }).join("") + "</div>";
+      else if (x.t === "vid") out += '<figure class="vid"><video src="' + esc(x.src) + '"' + (x.poster ? ' poster="' + esc(x.poster) + '"' : "") + ' controls playsinline muted preload="none"' + (x.c ? ' aria-label="' + esc(x.c) + '"' : "") + "></video>" + (x.c ? "<figcaption>" + nl(x.c) + "</figcaption>" : "") + "</figure>";
       else if (x.t === "doc") out += '<p><a class="btn btn-soft" href="' + esc(x.href) + '">PDF: ' + esc(x.x) + "</a></p>";
     });
     var prev = data.berichte[idx + 1], next = data.berichte[idx - 1];
