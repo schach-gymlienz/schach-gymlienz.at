@@ -7,7 +7,7 @@
    "kategorie": "Weihnachtsturnier",
    "vorschau": "assets/archiv/vorschau/2026-27_26-weihnachtsschachturnier-2026-v3.jpg",
    "auszug": "Rekord beim Weihnachtsschachturnier: 176 Schüler:innen aus 14 Schulen spielten im Gym Lienz um Pokale, Medaillen und Sachpreise – Ernesto Squasi gewann denkbar knapp vor Raphael Meier.",
-   "bilder": 15,
+   "bilder": 17,
    "bloecke": [
     {
      "t": "p",
@@ -123,6 +123,16 @@
      "x": "2. Klassen"
     },
     {
+     "t": "img",
+     "i": [
+      {
+       "src": "assets/archiv/2026-27/26-weihnachtsschachturnier-2026-foto-2kl.jpg",
+       "alt": "Siegerehrung 2. Klassen"
+      }
+     ],
+     "c": ""
+    },
+    {
      "t": "ti",
      "x": [
       "Spannender hätte es in den 2. Klassen kaum sein können: Gleich fünf Spieler:innen erreichten 6 Punkte, sodass die Feinwertung entscheiden musste. Ganz oben stand am Ende Markus Mayerl von der MS Nußdorf-Debant. Martin Ivanov und David Lamprecht (beide Gym) belegten die Plätze zwei und drei, knapp dahinter Benjamin Steiner und Anita Stuto – ebenfalls mit 6 Punkten."
@@ -137,6 +147,16 @@
     {
      "t": "h",
      "x": "3. Klassen"
+    },
+    {
+     "t": "img",
+     "i": [
+      {
+       "src": "assets/archiv/2026-27/26-weihnachtsschachturnier-2026-foto-3kl.jpg",
+       "alt": "Siegerehrung 3. Klassen"
+      }
+     ],
+     "c": ""
     },
     {
      "t": "ti",
